@@ -1,0 +1,4 @@
+/bin/
+*.exe
+podcast
+.DS_Store
